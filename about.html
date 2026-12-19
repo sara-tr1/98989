@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="متجر قطط تجريبي، مشروع جامعي مستقل لتصميم صفحات الويب.">
+<title>من نحن وأنواع القطط | CAT HOUSE</title>
+<link rel="stylesheet" href="style.css">
+<script src="script.js" defer></script>
+</head>
+<body>
+<header class="header"><div class="container nav-wrap"><a class="brand" href="index.html"><span class="mark" aria-hidden="true">🐾</span><span lang="en">CAT<span> HOUSE</span><small>بيت القطط</small></span></a><nav aria-label="القائمة الرئيسية"><a href="index.html">الرئيسية</a><a href="about.html" aria-current="page">من نحن</a><a href="contact.html">تواصل معنا</a></nav></div></header>
+<main>
+<section class="container intro">
+<p class="eyebrow">About Us | من نحن</p>
+<h1>تعرّف على <em>Cat House.</em></h1>
+<p>متجر إلكتروني تجريبي للقطط، صُمم كمشروع جامعي مستقل لتسهيل التعرف على السلالات وخصائصها ومحاكاة عملية الشراء.</p>
+</section>
+<section class="container about-box" aria-label="نبذة عن المتجر">
+<div><h2>من نحن؟</h2><p>Cat House مشروع تعليمي مستوحى من متجر Petholicks في أرجان، دبي، والذي يوفر الحيوانات الأليفة ومستلزماتها. نسعى في نموذجنا إلى تقديم تجربة تصفح بسيطة، ومعلومات موجزة عن أنواع القطط، وصفحة طلب واضحة تتغير فيها الأسعار تلقائيًا.</p><h3>هدفنا</h3><p>تعزيز مفهوم الاقتناء المسؤول، وتطبيق تصميم صفحات ويب مترابطة باستخدام HTML وCSS وJavaScript.</p><a class="text-link" href="https://www.petholicksdubai.com/" target="_blank" rel="noopener noreferrer">المصدر الرسمي للمتجر المرجعي ↗</a><div class="about-actions"><a class="button" href="#cats">تصفح القطط ←</a><a class="text-link" href="contact.html">تواصل معنا ←</a></div></div>
+<figure class="about-photo"><img src="maine.jpg" alt="قط من سلالة مين كون" width="768" height="512"><figcaption>صورة توضيحية للقطط</figcaption></figure>
+</section>
+<section class="container section catalog" id="cats"><div class="filter-bar"><h2>أنواع القطط المتوفرة تجريبيًا</h2><div class="filters" aria-label="تصفية حسب الفراء"><button type="button" class="filter active" data-filter="all" aria-pressed="true">الكل</button><button type="button" class="filter" data-filter="قصير" aria-pressed="false">فراء قصير</button><button type="button" class="filter" data-filter="طويل" aria-pressed="false">فراء طويل</button></div></div><div class="cat-grid"><article class="cat-card" data-hair="قصير"><img src="british.jpg" alt="البريطاني قصير الشعر" width="768" height="512" loading="lazy"><div class="cat-body"><p class="eyebrow">British Shorthair</p><h3>البريطاني قصير الشعر</h3><p>قط بملامح مستديرة وفراء قصير كثيف.</p><span class="hair">فراء قصير</span><div class="cat-bottom"><strong>850 <small>د.إ</small></strong><a class="button small" href="contact.html?cat=british#order">اختيار وشراء ←</a></div></div></article><article class="cat-card" data-hair="طويل"><img src="persian.jpg" alt="القط الشيرازي" width="768" height="512" loading="lazy"><div class="cat-body"><p class="eyebrow">Persian</p><h3>القط الشيرازي</h3><p>قط ذو فراء طويل وناعم ومظهر مميز.</p><span class="hair">فراء طويل</span><div class="cat-bottom"><strong>950 <small>د.إ</small></strong><a class="button small" href="contact.html?cat=persian#order">اختيار وشراء ←</a></div></div></article><article class="cat-card" data-hair="طويل"><img src="ragdoll.jpg" alt="راغدول" width="768" height="512" loading="lazy"><div class="cat-body"><p class="eyebrow">Ragdoll</p><h3>راغدول</h3><p>قط ذو عينين زرقاوين وفراء ناعم بلون مميز.</p><span class="hair">فراء طويل</span><div class="cat-bottom"><strong>1200 <small>د.إ</small></strong><a class="button small" href="contact.html?cat=ragdoll#order">اختيار وشراء ←</a></div></div></article><article class="cat-card" data-hair="طويل"><img src="maine.jpg" alt="مين كون" width="768" height="512" loading="lazy"><div class="cat-body"><p class="eyebrow">Maine Coon</p><h3>مين كون</h3><p>قط كبير الحجم بفراء طويل وأذنين مميزتين.</p><span class="hair">فراء طويل</span><div class="cat-bottom"><strong>1500 <small>د.إ</small></strong><a class="button small" href="contact.html?cat=maine#order">اختيار وشراء ←</a></div></div></article></div><p class="muted">الأسعار افتراضية بالدرهم الإماراتي؛ الصور توضيحية ولا تمثل حيوانات معروضة فعليًا للبيع.</p><p id="filterMessage" class="muted" role="status">عدد الأنواع: 4</p></section>
+<section class="container notice"><strong>معلومة مهمة</strong><p>الشخصية والصحة تختلف من قط لآخر حتى داخل السلالة الواحدة. القرار المسؤول يعتمد على احتياجات الحيوان وظروف المنزل، لا السعر والصورة فقط.</p></section></main>
+<footer><div class="container footer-row"><div><strong>CAT HOUSE</strong><p>مشروع جامعي مستقل مستوحى من متجر Petholicks في دبي. الصور والأسعار والطلبات تجريبية.</p></div><a href="https://www.petholicksdubai.com/" target="_blank" rel="noopener noreferrer">المتجر المرجعي ↗</a></div></footer>
+</body>
+</html>
